@@ -26,20 +26,23 @@ layout: null
     <article class="doc" id="id" lang="id">
       <h1>Kebijakan Privasi</h1>
       <p class="date">Berlaku sejak: {{ site.gudang.effective_date_id }}</p>
-      <p>Gudang Offline adalah aplikasi pencatatan stok yang berjalan tanpa internet. Tidak ada akun, tidak perlu mendaftar, dan tidak ada server milik kami. Kami, {{ site.gudang.developer }}, tidak punya akses ke data persediaan Anda dan tidak menjual data apa pun. Selain cadangan ke Google Drive yang Anda sambungkan sendiri, data hanya dikirim otomatis ke Google, untuk iklan dan diagnostik pemindai, seperti dijelaskan di bawah.</p>
+      <p>Gudang Offline adalah aplikasi pencatatan stok yang berjalan tanpa internet. Tidak ada akun, tidak perlu mendaftar, dan tidak ada server milik kami. Kami, {{ site.gudang.developer }}, tidak punya akses ke data persediaan Anda dan tidak menjual data apa pun. Selain cadangan ke Google Drive yang Anda sambungkan sendiri dan pencarian nama barang yang Anda minta sendiri, data hanya dikirim otomatis ke Google, untuk iklan dan diagnostik pemindai, seperti dijelaskan di bawah.</p>
       <h2>Data yang tersimpan di HP Anda</h2>
-      <p>Aplikasi menyimpan data barang, transaksi stok, foto barang, kop surat, nama penanda tangan, dan pengaturan di penyimpanan pribadi aplikasi di HP Anda. Data ini tidak pernah keluar dari HP kecuali Anda sendiri yang mencadangkan atau membagikannya. Kami tidak dapat melihatnya.</p>
+      <p>Aplikasi menyimpan data barang, transaksi stok, foto barang, daftar belanja, hitungan stok opname yang belum selesai, kop surat, nama penanda tangan, dan pengaturan di penyimpanan pribadi aplikasi di HP Anda. Data ini tidak pernah keluar dari HP kecuali Anda sendiri yang mencadangkan atau membagikannya. Kami tidak dapat melihatnya.</p>
       <p>Saat foto barang disimpan, aplikasi membuang data lokasi (GPS) dari foto tersebut.</p>
       <h2>Kamera</h2>
       <p>Kamera hanya dipakai saat Anda memindai barcode atau kode QR, atau memotret barang. Gambar diproses di HP Anda.</p>
       <h2>Google ML Kit (pemindai barcode)</h2>
       <p>Pemindai barcode memakai Google ML Kit yang berjalan di HP Anda. ML Kit dapat mengirim informasi teknis ke Google untuk diagnostik dan analitik penggunaan: model perangkat dan versi Android, nama dan versi aplikasi, data kinerja dan galat, serta pengenal instalasi aplikasi. Menurut Google, data ini dienkripsi saat dikirim dan tidak diteruskan ke pihak ketiga. Daftar yang diterbitkan Google tidak mencakup gambar kamera maupun isi kode yang dipindai. Rinciannya: <a href="https://developers.google.com/ml-kit/android-data-disclosure">pengungkapan data ML Kit</a>.</p>
+      <h2>Cari nama barang di internet (opsional)</h2>
+      <p>Tombol “Cari nama di internet” di form barang mencari nama dan merk barang di Open Food Facts (openfoodfacts.org), database produk terbuka dan gratis. Pencarian hanya terjadi saat Anda menekan tombol itu, tidak pernah otomatis, dan aplikasi menjelaskannya dulu sebelum pencarian pertama.</p>
+      <p>Yang dikirim hanya nomor barcode barang itu, lewat sambungan terenkripsi, bersama nama dan versi aplikasi, email pengembang, dan bahasa aplikasi (untuk memilih nama produk yang sesuai). Data persediaan, foto, dan data pribadi Anda tidak ikut dikirim. Seperti pada setiap sambungan internet, server Open Food Facts dapat melihat alamat IP Anda dan mengelolanya menurut <a href="https://world.openfoodfacts.org/privacy">kebijakan privasi Open Food Facts</a>.</p>
       <h2>Cadangan Google Drive (opsional)</h2>
       <p>Jika Anda menyambungkan Google Drive, aplikasi meminta izin Google untuk mengakses hanya berkas yang dibuatnya sendiri. Cadangan data, foto, dan kop surat diunggah ke Google Drive milik Anda dan tunduk pada Persyaratan Layanan serta Kebijakan Privasi Google. Kami tidak pernah menerima berkas tersebut. Anda dapat memutus sambungan Google Drive di aplikasi kapan saja dan menghapus berkas cadangan dari Drive Anda.</p>
       <h2>Ekspor, berkas cadangan, dan berbagi</h2>
-      <p>Saat Anda mengekspor ke Excel atau PDF, menyimpan berkas cadangan, atau membagikan daftar barang (misalnya lewat WhatsApp), data hanya pergi ke tempat atau aplikasi yang Anda pilih. Aplikasi atau layanan itu memprosesnya menurut kebijakannya sendiri.</p>
+      <p>Saat Anda mengekspor ke Excel atau PDF, menyimpan berkas cadangan, atau membagikan daftar barang atau daftar belanja (misalnya lewat WhatsApp), data hanya pergi ke tempat atau aplikasi yang Anda pilih. Aplikasi atau layanan itu memprosesnya menurut kebijakannya sendiri.</p>
       <h2>Notifikasi dan kunci aplikasi</h2>
-      <p>Notifikasi menampilkan kemajuan ekspor dan pencadangan, hasil pencadangan, dan pengingat kedaluwarsa. Anda dapat mematikannya di pengaturan Android.</p>
+      <p>Notifikasi menampilkan kemajuan ekspor dan pencadangan, hasil pencadangan, pengingat kedaluwarsa, dan pengingat stok menipis. Anda dapat mematikannya di pengaturan Android.</p>
       <p>Kunci aplikasi memakai sidik jari, wajah, atau kunci layar HP Anda. Aplikasi tidak pernah menerima data biometrik Anda.</p>
       <h2>Fitur Google Play</h2>
       <p>Pembaruan dan ulasan di dalam aplikasi disediakan oleh Google Play Store dan tunduk pada Kebijakan Privasi Google.</p>
@@ -49,7 +52,7 @@ layout: null
       <p>Versi gratis menampilkan iklan dari Google AdMob: banner di bagian bawah layar, satu iklan di tab Laporan, dan video berhadiah yang hanya diputar bila Anda memilih “Hilangkan iklan 24 jam”. Data persediaan Anda tidak pernah dikirim ke penyedia iklan.</p>
       <p>Untuk menampilkan dan mengukur iklan serta mencegah penipuan, SDK Google Mobile Ads mengumpulkan dan membagikan ke Google: alamat IP (untuk perkiraan lokasi umum), interaksi dengan aplikasi dan iklan, informasi diagnostik, serta pengenal perangkat seperti ID iklan Android. Data ini dienkripsi saat dikirim. Rinciannya: <a href="https://policies.google.com/technologies/partner-sites">cara Google menggunakan informasi dari aplikasi yang memakai layanannya</a>.</p>
       <p>Pengguna di Wilayah Ekonomi Eropa, Inggris, dan Swiss dimintai persetujuan sebelum iklan dimuat, dan dapat mengubahnya kapan saja di Lainnya &gt; Pilihan privasi iklan. ID iklan dapat direset atau dihapus di Setelan Android. Kami sendiri tidak memakai analitik.</p>
-      <p>Selain iklan, diagnostik ML Kit, Google Drive (bila disambungkan), fitur Google Play, dan halaman kebijakan ini (dimuat dari situs web kami di GitHub Pages), aplikasi tidak memakai internet.</p>
+      <p>Selain iklan, diagnostik ML Kit, pencarian nama barang di Open Food Facts (bila Anda minta), Google Drive (bila disambungkan), fitur Google Play, dan halaman kebijakan ini (dimuat dari situs web kami di GitHub Pages), aplikasi tidak memakai internet.</p>
       <h2>Penyimpanan dan penghapusan data</h2>
       <p>Data tetap di HP Anda sampai Anda menghapusnya di aplikasi atau mencopot aplikasi, yang menghapus seluruh data aplikasi. Cadangan tetap di Google Drive Anda sampai Anda menghapusnya.</p>
       <h2>Anak-anak</h2>
@@ -62,20 +65,23 @@ layout: null
     <article class="doc" id="en" lang="en">
       <h1>Privacy Policy</h1>
       <p class="date">Effective date: {{ site.gudang.effective_date_en }}</p>
-      <p>Gudang Offline is an inventory app that works without internet. It has no account, no sign-up and no server of ours. We, {{ site.gudang.developer }}, have no access to your inventory data and do not sell any data. Apart from backups to a Google Drive you connect yourself, data is sent automatically only to Google, for ads and scanner diagnostics, as described below.</p>
+      <p>Gudang Offline is an inventory app that works without internet. It has no account, no sign-up and no server of ours. We, {{ site.gudang.developer }}, have no access to your inventory data and do not sell any data. Apart from backups to a Google Drive you connect yourself and item name searches you ask for, data is sent automatically only to Google, for ads and scanner diagnostics, as described below.</p>
       <h2>Data stored on your device</h2>
-      <p>The app stores your items, stock transactions, item photos, letterhead details, signatory names and settings in its private storage on your phone. This data never leaves your device unless you choose to back it up or share it. We cannot see it.</p>
+      <p>The app stores your items, stock transactions, item photos, shopping list, stock counts in progress, letterhead details, signatory names and settings in its private storage on your phone. This data never leaves your device unless you choose to back it up or share it. We cannot see it.</p>
       <p>When you save an item photo, the app removes location (GPS) data from it.</p>
       <h2>Camera</h2>
       <p>The camera is used only when you scan a barcode or QR code, or take an item photo. Images are processed on your device.</p>
       <h2>Google ML Kit (barcode scanning)</h2>
       <p>Barcode scanning uses Google ML Kit, which runs on your device. ML Kit may send Google technical information for diagnostics and usage analytics: device model and Android version, app name and version, performance and error data, and an identifier for the app installation. Google states that this data is encrypted in transit and not transferred to third parties. The list Google publishes does not include camera images or the content of scanned codes. Details: <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure</a>.</p>
+      <h2>Find item names online (optional)</h2>
+      <p>The “Find name online” button in the item form looks up an item's name and brand on Open Food Facts (openfoodfacts.org), a free and open product database. A search happens only when you tap that button, never automatically, and the app explains this before your first search.</p>
+      <p>Only that item's barcode number is sent, over an encrypted connection, together with the app name and version, the developer's email and the app language (to pick the right product name). Your inventory data, photos and personal data are not sent. As with any internet connection, Open Food Facts' servers can see your IP address, which they handle under the <a href="https://world.openfoodfacts.org/privacy">Open Food Facts privacy policy</a>.</p>
       <h2>Google Drive backup (optional)</h2>
       <p>If you connect Google Drive, the app asks Google for permission to access only the files it creates. Backups of your data, photos and letterhead are uploaded to your own Google Drive and handled under Google's Terms of Service and Privacy Policy. We never receive these files. You can disconnect Google Drive in the app at any time and delete the backup files from your Drive.</p>
       <h2>Exports, backup files and sharing</h2>
-      <p>When you export to Excel or PDF, save a backup file, or share an item list (for example through WhatsApp), the data goes only to the place or app you choose. That app or service handles it under its own policy.</p>
+      <p>When you export to Excel or PDF, save a backup file, or share an item list or shopping list (for example through WhatsApp), the data goes only to the place or app you choose. That app or service handles it under its own policy.</p>
       <h2>Notifications and app lock</h2>
-      <p>Notifications show export and backup progress, backup results and expiry reminders. You can turn them off in Android settings.</p>
+      <p>Notifications show export and backup progress, backup results, expiry reminders and low stock reminders. You can turn them off in Android settings.</p>
       <p>App lock uses your phone's fingerprint, face or screen lock. The app never receives your biometric data.</p>
       <h2>Google Play features</h2>
       <p>In-app updates and in-app reviews are provided by the Google Play Store and governed by Google's Privacy Policy.</p>
@@ -85,7 +91,7 @@ layout: null
       <p>The free version shows ads from Google AdMob: a banner at the bottom of the screen, one ad on the Reports tab, and rewarded videos that play only when you choose “Remove ads for 24 hours”. Your inventory data is never sent to ad providers.</p>
       <p>To show and measure ads and to prevent fraud, the Google Mobile Ads SDK collects and shares with Google: your IP address (for approximate location), app and ad interactions, diagnostic information, and device identifiers such as the Android advertising ID. This data is encrypted in transit. Details: <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.</p>
       <p>Users in the European Economic Area, the UK and Switzerland are asked for consent before ads load, and can change it at any time under More &gt; Ad privacy options. You can reset or delete the advertising ID in Android settings. We use no analytics of our own.</p>
-      <p>Apart from ads, ML Kit diagnostics, Google Drive (when connected), Google Play features, and this policy page (loaded from our website on GitHub Pages), the app does not use the internet.</p>
+      <p>Apart from ads, ML Kit diagnostics, item name searches on Open Food Facts (when you ask), Google Drive (when connected), Google Play features, and this policy page (loaded from our website on GitHub Pages), the app does not use the internet.</p>
       <h2>Keeping and deleting your data</h2>
       <p>Your data stays on your phone until you delete it in the app or uninstall the app, which removes all app data. Backups stay in your Google Drive until you delete them.</p>
       <h2>Children</h2>
