@@ -1,0 +1,169 @@
+---
+layout: null
+---
+{%- comment -%}
+  Halaman muka Buku Kas. Alamatnya: https://dyonadryan1.github.io/buku-kas/
+  Hanya tiga setelan di bawah ini yang perlu disunting.
+  Gaya halaman memakai _includes/gudang-style.css yang sudah ada di situs ini.
+{%- endcomment -%}
+{%- assign pengembang = "Eon Dubz" -%}
+{%- assign email = "eondubz@gmail.com" -%}
+{%- assign paket = "com.eondubz.bukukas" -%}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Buku Kas (Cash Book) — income, expenses, dues and bills on your phone</title>
+  <meta name="description" content="Buku Kas (Cash Book) records income and expenses, member dues, bills, arisan and budgets on your own phone, with reports and backup to your own Google Drive. Aplikasi buku kas untuk bendahara, keluarga, dan usaha kecil.">
+  <meta name="theme-color" content="#8B0000">
+  <link rel="canonical" href="https://dyonadryan1.github.io/buku-kas/">
+  <link rel="icon" type="image/png" href="/buku-kas/favicon.png">
+  <link rel="apple-touch-icon" href="/buku-kas/icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Buku Kas (Cash Book)">
+  <meta property="og:description" content="Income, expenses, member dues, bills, arisan and budgets on your own phone. Buku kas untuk bendahara, keluarga, dan usaha kecil.">
+  <meta property="og:image" content="https://dyonadryan1.github.io/buku-kas/icon.png">
+  <meta property="og:url" content="https://dyonadryan1.github.io/buku-kas/">
+  <style>{% include gudang-style.css %}
+:root{--brand:#8B0000;--brand-ink:#FFFFFF;--in:#1B7F3B;--out:#B3261E}
+@media (prefers-color-scheme:dark){:root{--brand:#FF8A80;--brand-ink:#1B0A0A;--in:#7DDC9A;--out:#FFB4AB}}
+.rule{height:1.1rem;margin:1.25rem 0 1.5rem;max-width:15rem;border-top:1px solid var(--kraft);border-bottom:3px double var(--kraft);background:linear-gradient(90deg,transparent 22%,var(--kraft) 22%,var(--kraft) calc(22% + 1px),transparent calc(22% + 1px),transparent 68%,var(--kraft) 68%,var(--kraft) calc(68% + 1px),transparent calc(68% + 1px),transparent 84%,var(--kraft) 84%,var(--kraft) calc(84% + 1px),transparent calc(84% + 1px))}
+.page{scroll-margin-top:50vh}
+.page h2{font-size:1.2rem;margin:2.5rem 0 .6rem}
+.ledger{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.row{display:grid;grid-template-columns:44px 1fr auto;gap:.85rem;align-items:center;padding:.9rem 1rem}
+.row+.row{border-top:1px solid var(--line)}
+.avatar{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--paper);color:var(--muted);font-weight:650}
+.name{display:block;font-weight:650}
+.sub{display:block;color:var(--muted);font-size:.88rem}
+.chips{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.35rem}
+.chip{font-size:.78rem;padding:.05rem .5rem;border-radius:6px;background:color-mix(in srgb,var(--kraft) 18%,transparent)}
+.amt{text-align:right;line-height:1.15}
+.amt b{display:block;font-size:1.3rem;font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
+.amt small{color:var(--muted)}
+.amt.in b{color:var(--in)}
+.amt.out b{color:var(--out)}
+.ledger figcaption{padding:.6rem 1rem .8rem;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+.note{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:.6rem 1.15rem}
+.note p{margin:.6rem 0}
+.foot p{margin:.25rem 0}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="bar">
+      <a class="brand" href="/buku-kas/"><img src="/buku-kas/icon.png" width="32" height="32" alt="">Buku Kas</a>
+      <nav class="lang" aria-label="Language">
+        <a href="#en" hreflang="en" lang="en">English</a>
+        <a href="#id" hreflang="id" lang="id">Indonesia</a>
+      </nav>
+    </header>
+    <div class="rule" aria-hidden="true"></div>
+    <main>
+    <section class="page" id="id" lang="id">
+      <div class="hero">
+        <h1>Buku Kas</h1>
+        <p class="lead">Aplikasi buku kas untuk bendahara kelompok, keluarga, dan usaha kecil. Catat pemasukan dan pengeluaran, iuran anggota, tagihan, arisan, dan anggaran — langsung di HP, tanpa internet.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://play.google.com/store/apps/details?id={{ paket }}">Pasang dari Google Play</a>
+          <a class="btn" href="/buku-kas/privacy/#id">Kebijakan privasi</a>
+        </div>
+      </div>
+      <figure class="ledger" aria-label="Contoh dua catatan kas">
+        <div class="row">
+          <span class="avatar" aria-hidden="true">IA</span>
+          <div>
+            <span class="name">Iuran Bu Sari</span>
+            <span class="sub">Iuran Anggota</span>
+          </div>
+          <div class="amt in"><b>+50.000</b><small>Rp</small></div>
+        </div>
+        <div class="row">
+          <span class="avatar" aria-hidden="true">PE</span>
+          <div>
+            <span class="name">Alat kebersihan</span>
+            <span class="sub">Perlengkapan</span>
+            <span class="chips"><span class="chip">Ada foto nota</span></span>
+          </div>
+          <div class="amt out"><b>−35.000</b><small>Rp</small></div>
+        </div>
+        <figcaption>Contoh catatan: satu pemasukan iuran dan satu pengeluaran yang dilampiri foto nota.</figcaption>
+      </figure>
+      <h2>Yang bisa Anda lakukan</h2>
+      <ul class="facts">
+        <li><strong>Catat pemasukan dan pengeluaran</strong><span>Beberapa buku kas, kategori, foto nota, dan pindah dana antarbuku.</span></li>
+        <li><strong>Iuran anggota</strong><span>Tandai lunas per bulan, lihat siapa yang belum bayar, dan kirim pengingatnya.</span></li>
+        <li><strong>Tagihan, utang, dan catatan rutin</strong><span>Diingatkan saat jatuh tempo; transaksi yang berulang bisa dicatat otomatis.</span></li>
+        <li><strong>Arisan dan anggaran</strong><span>Catat setoran dan kocok pemenang arisan; pasang batas pengeluaran per kategori.</span></li>
+        <li><strong>Cocokkan kas dan tutup buku</strong><span>Bandingkan uang yang ada dengan catatan, lalu kunci bulan yang sudah selesai.</span></li>
+        <li><strong>Laporan PDF, Excel, dan gambar</strong><span>Laporan per periode, kuitansi, dan rekap iuran; impor dan ekspor Excel.</span></li>
+        <li><strong>Cadangan ke Google Drive Anda</strong><span>Otomatis, atau ke berkas di HP; satu buku bisa dikirim ke HP lain, dengan sandi bila perlu.</span></li>
+        <li><strong>Kunci aplikasi dan widget</strong><span>PIN atau sidik jari; saldo kas di layar utama HP.</span></li>
+      </ul>
+      <h2>Data Anda dan Google Drive</h2>
+      <div class="note">
+        <p>Catatan kas tersimpan di HP Anda. Buku Kas tidak punya server, dan kami tidak pernah menerima catatan Anda.</p>
+        <p>Cadangan Google Drive bersifat pilihan. Saat dihubungkan, aplikasi hanya meminta akses ke berkas yang dibuatnya sendiri (izin <code>drive.file</code>) dan ke folder data miliknya sendiri di Drive Anda (izin <code>drive.appdata</code>), sehingga tidak bisa melihat isi Drive Anda yang lain, dan memakainya hanya untuk menyimpan serta memulihkan cadangan dan menampilkan akun mana yang tersambung. Sambungan bisa diputus kapan saja di aplikasi, atau lewat <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</p>
+        <p>Penggunaan informasi yang diterima Buku Kas dari Google API mematuhi <a href="https://developers.google.com/terms/api-services-user-data-policy">Kebijakan Data Pengguna Layanan Google API</a>, termasuk persyaratan Penggunaan Terbatas (Limited Use).</p>
+        <p>Aplikasi menampilkan iklan dari Google AdMob. Rinciannya ada di <a href="/buku-kas/privacy/#id">kebijakan privasi</a>.</p>
+      </div>
+    </section>
+    <section class="page" id="en" lang="en">
+      <div class="hero">
+        <h1>Buku Kas</h1>
+        <p class="lead">A cash book app for group treasurers, families and small shops, named “Cash Book” on English-language phones. Record income and expenses, member dues, bills, arisan and budgets — on your phone, with no internet needed.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://play.google.com/store/apps/details?id={{ paket }}">Install from Google Play</a>
+          <a class="btn" href="/buku-kas/privacy/#en">Privacy policy</a>
+        </div>
+      </div>
+      <figure class="ledger" aria-label="Two sample cash book entries">
+        <div class="row">
+          <span class="avatar" aria-hidden="true">MD</span>
+          <div>
+            <span class="name">Mrs Sari’s dues</span>
+            <span class="sub">Member dues</span>
+          </div>
+          <div class="amt in"><b>+50.000</b><small>Rp</small></div>
+        </div>
+        <div class="row">
+          <span class="avatar" aria-hidden="true">SU</span>
+          <div>
+            <span class="name">Cleaning supplies</span>
+            <span class="sub">Supplies</span>
+            <span class="chips"><span class="chip">Receipt photo attached</span></span>
+          </div>
+          <div class="amt out"><b>−35.000</b><small>Rp</small></div>
+        </div>
+        <figcaption>Sample entries: dues received from a member, and an expense with a receipt photo attached.</figcaption>
+      </figure>
+      <h2>What you can do</h2>
+      <ul class="facts">
+        <li><strong>Record income and expenses</strong><span>Several cash books, categories, receipt photos and transfers between books.</span></li>
+        <li><strong>Member dues</strong><span>Mark each month as paid, see who has not paid yet and send them a reminder.</span></li>
+        <li><strong>Bills, debts and recurring entries</strong><span>Get reminded when they fall due; repeating transactions can be recorded automatically.</span></li>
+        <li><strong>Arisan and budgets</strong><span>Record contributions and draw the winner of an arisan (savings circle); set spending limits per category.</span></li>
+        <li><strong>Check cash and close the books</strong><span>Compare the money on hand with your records, then lock a finished month.</span></li>
+        <li><strong>PDF, Excel and image reports</strong><span>Reports for any period, receipts and dues summaries; Excel import and export.</span></li>
+        <li><strong>Backup to your own Google Drive</strong><span>Automatically, or to a file on your phone; a book can be sent to another phone, with a password if you like.</span></li>
+        <li><strong>App lock and widget</strong><span>A PIN or your fingerprint; your cash balance on the home screen.</span></li>
+      </ul>
+      <h2>Your data and Google Drive</h2>
+      <div class="note">
+        <p>Your cash records are stored on your phone. Buku Kas has no server, and we never receive your records.</p>
+        <p>Google Drive backup is optional. When you connect it, the app asks only for access to the files it creates itself (the <code>drive.file</code> permission) and to its own app data folder in your Drive (the <code>drive.appdata</code> permission), so it cannot see the rest of your Drive, and it uses that access only to save and restore your backup and to show which account is connected. You can disconnect in the app at any time, or at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</p>
+        <p>Buku Kas’s use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+        <p>The app shows ads from Google AdMob. Details are in the <a href="/buku-kas/privacy/#en">privacy policy</a>.</p>
+      </div>
+    </section>
+    </main>
+    <footer class="foot">
+      <p>Contact / Kontak: <a href="mailto:{{ email }}">{{ email }}</a></p>
+      <p><a href="/buku-kas/terms/">Terms of Service / Ketentuan Layanan</a></p>
+      <p>&copy; {{ site.time | date: "%Y" }} {{ pengembang }}</p>
+    </footer>
+  </div>
+  <script>if(!location.hash&&/^(id|in)\b/i.test(navigator.language||""))location.replace("#id")</script>
+</body>
+</html>
